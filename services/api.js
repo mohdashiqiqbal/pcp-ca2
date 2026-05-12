@@ -6,9 +6,9 @@ const BASE_URL = "https://t4e-testserver.onrender.com/api";
 export const fetchActivities = async () => {
   try {
     const tokenRes = await axios.post(`${BASE_URL}/public/token`, {
-      studentId: "E0223028",
+      studentId: "E0323017",
       set: "setB",
-      password: "147036",
+      password: "764928",
     });
 
     const token = tokenRes.data.token;
